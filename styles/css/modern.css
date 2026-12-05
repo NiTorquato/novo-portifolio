@@ -98,11 +98,13 @@ header h2 { font-size: 1.1rem; font-weight: 700; }
 .intro { max-width: 650px; }
 
 .intro .title h1 {
-    max-width: 640px;
-    font-size: 4rem;
-    line-height: 0.98;
+    max-width: 20ch;
+    font-size: clamp(2.25rem, 5vw, 4rem);
+    line-height: 1.04;
     letter-spacing: 0;
     margin: 18px 0 16px;
+    text-wrap: balance;
+    overflow-wrap: break-word;
 }
 
 .intro .title .eyebrow {
@@ -126,12 +128,14 @@ header h2 { font-size: 1.1rem; font-weight: 700; }
     font-size: 1.08rem;
     font-weight: 600;
     margin-bottom: 18px;
+    line-height: 1.45;
 }
 
 .intro .title p {
     max-width: 540px;
     color: var(--color-text-muted);
     font-size: 1.05rem;
+    line-height: 1.65;
     margin-bottom: 30px;
 }
 
@@ -302,7 +306,7 @@ a:focus-visible, .menu-toggle:focus-visible, .toggle input:focus-visible + .labe
     :root { --padding-container: 0 24px; }
     header .container .toggle { display: flex; }
     .banner { min-height: 0; flex-direction: row; gap: 42px; }
-    .intro .title h1 { font-size: 3.2rem; }
+    .intro .title h1 { font-size: clamp(2.5rem, 6vw, 3.2rem); }
     .profile { flex-basis: min(35vw, 320px); width: min(35vw, 320px); }
     .cards-projects { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
@@ -317,7 +321,8 @@ a:focus-visible, .menu-toggle:focus-visible, .toggle input:focus-visible + .labe
     .toggle { margin-left: auto; }
     .banner { flex-direction: column-reverse; padding: 36px 0 52px; gap: 36px; text-align: left; }
     .intro, .intro .title { width: 100%; text-align: left; }
-    .intro .title h1 { font-size: 3rem; }
+    .intro .title h1 { max-width: 18ch; font-size: clamp(2.25rem, 9vw, 3rem); }
+    .intro .title > span:not(.eyebrow) { font-size: 1rem; }
     .intro .title p { margin-bottom: 24px; }
     .profile { flex: 0 0 auto; width: min(72vw, 320px); align-self: flex-start; }
     .actions { flex-direction: row; flex-wrap: wrap; justify-content: flex-start; margin-bottom: 0; }
